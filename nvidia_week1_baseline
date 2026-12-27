@@ -1,0 +1,348 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "2c553dbd-d9b6-43d7-b6be-901c095e1514",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "NVIDIA AI Technology - Week 1 Baseline\n",
+      "Python version: 3.14.6\n",
+      "\n",
+      "Self-assessment:\n",
+      "Python: Beginner\n",
+      "Logic: Beginner\n",
+      "Data literacy: Beginner\n",
+      "\n",
+      "Sample data: [10, 12, 15, 18, 20]\n",
+      "Number of records: 5\n",
+      "Average: 15\n",
+      "\n",
+      "Logic check:\n",
+      "10 is below the threshold\n",
+      "12 is below the threshold\n",
+      "15 meets the threshold\n",
+      "18 meets the threshold\n",
+      "20 meets the threshold\n"
+     ]
+    }
+   ],
+   "source": [
+    "# NVIDIA AI Technology Week 1 Baseline Assessment\n",
+    "\n",
+    "import sys\n",
+    "from statistics import mean\n",
+    "\n",
+    "baseline = {\n",
+    "    \"Python\": \"Beginner\",\n",
+    "    \"Logic\": \"Beginner\",\n",
+    "    \"Data literacy\": \"Beginner\"\n",
+    "}\n",
+    "\n",
+    "print(\"NVIDIA AI Technology - Week 1 Baseline\")\n",
+    "print(\"Python version:\", sys.version.split()[0])\n",
+    "print(\"\\nSelf-assessment:\")\n",
+    "\n",
+    "for skill, level in baseline.items():\n",
+    "    print(f\"{skill}: {level}\")\n",
+    "\n",
+    "sample_data = [10, 12, 15, 18, 20]\n",
+    "\n",
+    "print(\"\\nSample data:\", sample_data)\n",
+    "print(\"Number of records:\", len(sample_data))\n",
+    "print(\"Average:\", round(mean(sample_data), 2))\n",
+    "\n",
+    "print(\"\\nLogic check:\")\n",
+    "for value in sample_data:\n",
+    "    if value >= 15:\n",
+    "        print(value, \"meets the threshold\")\n",
+    "    else:\n",
+    "        print(value, \"is below the threshold\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "16c8649a-396a-4934-86fe-32f07b6acc81",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Tool Verification\n",
+      "Python: 3.14.6\n",
+      "Jupyter Notebook package: 7.7.0\n",
+      "Git: git version 2.51.1.windows.1\n",
+      "Working folder: C:\\Users\\mugil\\Documents\\NVIDIA_Week1\n"
+     ]
+    }
+   ],
+   "source": [
+    "import sys\n",
+    "import subprocess\n",
+    "import pathlib\n",
+    "import notebook\n",
+    "\n",
+    "print(\"Tool Verification\")\n",
+    "print(\"Python:\", sys.version.split()[0])\n",
+    "print(\"Jupyter Notebook package:\", notebook.__version__)\n",
+    "print(\"Git:\", subprocess.check_output([\"git\", \"--version\"], text=True).strip())\n",
+    "print(\"Working folder:\", pathlib.Path.cwd())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "e29ce876-b0c8-47a4-be21-62870f621fa3",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Project: NVIDIA Week 1\n",
+      "Week: 1\n",
+      "Average score: 15.0\n",
+      "Setup complete: True\n",
+      "Sample values: [10, 20, 30]\n",
+      "\n",
+      "Data types:\n",
+      "str\n",
+      "int\n",
+      "float\n",
+      "bool\n",
+      "list\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "\n",
+      "Enter a sample number, such as 42:  42\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "You entered: 42\n",
+      "Double the value: 84\n"
+     ]
+    }
+   ],
+   "source": [
+    "project_name = \"NVIDIA Week 1\"\n",
+    "week_number = 1\n",
+    "average_score = 15.0\n",
+    "is_setup_complete = True\n",
+    "sample_values = [10, 20, 30]\n",
+    "\n",
+    "print(\"Project:\", project_name)\n",
+    "print(\"Week:\", week_number)\n",
+    "print(\"Average score:\", average_score)\n",
+    "print(\"Setup complete:\", is_setup_complete)\n",
+    "print(\"Sample values:\", sample_values)\n",
+    "\n",
+    "print(\"\\nData types:\")\n",
+    "print(type(project_name).__name__)\n",
+    "print(type(week_number).__name__)\n",
+    "print(type(average_score).__name__)\n",
+    "print(type(is_setup_complete).__name__)\n",
+    "print(type(sample_values).__name__)\n",
+    "\n",
+    "sample_input = int(input(\"\\nEnter a sample number, such as 42: \"))\n",
+    "print(\"You entered:\", sample_input)\n",
+    "print(\"Double the value:\", sample_input * 2)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "f6936328-dec0-4fbf-bd61-f7aa752fc0ef",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Exercise 1: 72 -> Good\n"
+     ]
+    }
+   ],
+   "source": [
+    "# NVIDIA Week 1: Five Conditional and Loop Exercises\n",
+    "\n",
+    "# Exercise 1: Classify a score\n",
+    "score = 72\n",
+    "\n",
+    "if score >= 80:\n",
+    "    category = \"Excellent\"\n",
+    "elif score >= 60:\n",
+    "    category = \"Good\"\n",
+    "else:\n",
+    "    category = \"Needs improvement\"\n",
+    "\n",
+    "print(\"Exercise 1:\", score, \"->\", category)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "b27ebefb-5856-4b8d-9f0d-c53c32a1d2be",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "\n",
+      "Exercise 2:\n",
+      "3 is odd\n",
+      "8 is even\n",
+      "11 is odd\n",
+      "14 is even\n",
+      "20 is even\n"
+     ]
+    }
+   ],
+   "source": [
+    "\n",
+    "# Exercise 2: Check even and odd numbers\n",
+    "numbers = [3, 8, 11, 14, 20]\n",
+    "\n",
+    "print(\"\\nExercise 2:\")\n",
+    "for number in numbers:\n",
+    "    if number % 2 == 0:\n",
+    "        print(number, \"is even\")\n",
+    "    else:\n",
+    "        print(number, \"is odd\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "d14f8f65-e315-4be4-b3e2-c16c5acbddc9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "\n",
+      "Exercise 3:\n",
+      "Values above 15 : 3\n"
+     ]
+    }
+   ],
+   "source": [
+    "# Exercise 3: Count values above a threshold\n",
+    "data = [12, 18, 7, 25, 30]\n",
+    "threshold = 15\n",
+    "count = 0\n",
+    "\n",
+    "for value in data:\n",
+    "    if value > threshold:\n",
+    "        count += 1\n",
+    "\n",
+    "print(\"\\nExercise 3:\")\n",
+    "print(\"Values above\", threshold, \":\", count)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "f5f00a18-8909-4562-bcb4-632339c01357",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "\n",
+      "Exercise 4:\n",
+      "Total: 92\n",
+      "Average: 18.4\n"
+     ]
+    }
+   ],
+   "source": [
+    "\n",
+    "# Exercise 4: Calculate a total using a loop\n",
+    "total = 0\n",
+    "\n",
+    "for value in data:\n",
+    "    total += value\n",
+    "\n",
+    "print(\"\\nExercise 4:\")\n",
+    "print(\"Total:\", total)\n",
+    "print(\"Average:\", total / len(data))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "73a2ee32-0f9d-4f1e-9462-60144966070c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "\n",
+      "Exercise 5:\n",
+      "-1 is invalid\n",
+      "0 is valid\n",
+      "5 is valid\n",
+      "10 is valid\n"
+     ]
+    }
+   ],
+   "source": [
+    "# Exercise 5: Validate values\n",
+    "test_values = [-1, 0, 5, 10]\n",
+    "\n",
+    "print(\"\\nExercise 5:\")\n",
+    "for value in test_values:\n",
+    "    if value < 0:\n",
+    "        print(value, \"is invalid\")\n",
+    "    else:\n",
+    "        print(value, \"is valid\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "4f1654d7-7d45-4899-a968-e61bcee4fd76",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.6"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
